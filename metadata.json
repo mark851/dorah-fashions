@@ -1,0 +1,6 @@
+{
+  "name": "Dorah Fashions",
+  "description": "Luxury bead and handwoven bag storefront, real-time UGX inventory, customer order tracking, and Firebase administrator suite for DORAH FASHIONS (dorafashions.online).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
